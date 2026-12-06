@@ -21,6 +21,10 @@
 
 * If the `Default download path` is not empty, downloading files will be saved to the path automatically instead of asking each time.
 
+  > ⚠️ **Security Warning:** Avoid setting a default download path when connecting to untrusted servers. If a server is compromised, an attacker could initiate file transfers and have files saved directly to the configured directory without prompting you to choose a destination. Existing files could also be overwritten if the attacker knows their filenames. Downloaded files are not executed automatically, but they could pose a security risk if you accidentally open or run them later.
+  >
+  > Leaving the `Default download path` empty preserves the destination selection dialog for every incoming transfer. This gives you a chance to notice unexpected transfers and cancel them before any files are downloaded. Only configure a default download path for trusted servers.
+
 * If you have `trz` on one of the `PATH` directory on the server, you can also enable drag files and directories to upload.
 
 ![tabby-trzsz config](https://trzsz.github.io/images/tabby_config.png)

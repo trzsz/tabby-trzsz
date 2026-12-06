@@ -18,6 +18,18 @@ div.trzsz-settings-tab
 				[(ngModel)]='config.store.trzszPlugin.defaultDownloadPath',
 				(ngModelChange)='config.save()',
 			)
+
+	.alert.alert-warning.mt-3(
+		*ngIf='config.store.trzszPlugin.defaultDownloadPath',
+		role='alert',
+	)
+		p
+			strong ⚠️ Security Warning
+		p
+			| When a default download path is set, incoming files are saved directly to that directory without prompting you to choose a destination. If you connect to an untrusted or compromised server, it could initiate file transfers and write files to this directory, potentially overwriting existing files if their names are known. Downloaded files are not executed automatically, but they may pose a security risk if you accidentally open or run them later.
+		p
+			| Leave this field empty to show a destination selection dialog for every incoming transfer. This gives you a chance to notice unexpected transfers and cancel them before any files are downloaded.
+
 	.form-line
 		.header
 			.title Enable drag and drop files and directories to upload
