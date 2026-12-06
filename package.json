@@ -1,6 +1,6 @@
 {
   "name": "tabby-trzsz",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "Supports trzsz ( trz / tsz ), which similar to rz / sz, and compatible with tmux.",
   "main": "dist/index.js",
   "files": [
